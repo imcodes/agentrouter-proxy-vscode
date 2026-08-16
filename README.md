@@ -77,22 +77,37 @@ For Claude models using `apiType: "messages"`, use the local messages endpoint:
 
 ```json
 {
-  "name": "Agent Router Claude",
-  "vendor": "customendpoint",
-  "apiKey": "unused-by-proxy",
-  "apiType": "messages",
-  "models": [
-    {
-      "id": "claude-opus-4-6",
-      "name": "Agt-R-Claude",
-      "url": "http://127.0.0.1:8787/v1/messages",
-      "toolCalling": true,
-      "vision": true,
-      "maxInputTokens": 128000,
-      "maxOutputTokens": 16000
-    }
-  ]
-}
+		"name": "Agent Router Claude",
+		"vendor": "customendpoint",
+		"apiKey": "unused-by-proxy",
+		"apiType": "messages",
+		"models": [
+			{
+				"id": "claude-opus-5",
+				"name": "Agt-R-Claude",
+				"url": "http://127.0.0.1:8787/v1/messages",
+				"toolCalling": true,
+				"vision": true,
+				"maxInputTokens": 128000,
+				"maxOutputTokens": 16000,
+				"requestHeaders": {
+					"User-Agent": "opencode/0.1.0"
+				}
+			},
+			{
+				"id": "claude-opus-4.8",
+				"name": "Agt-R-Claude",
+				"url": "http://127.0.0.1:8787/v1/messages",
+				"toolCalling": true,
+				"vision": true,
+				"maxInputTokens": 128000,
+				"maxOutputTokens": 16000,
+				"requestHeaders": {
+					"User-Agent": "opencode/0.1.0"
+				}
+			}
+		]
+	}
 ```
 
 ## Quick Checks
