@@ -18,7 +18,7 @@ It also preserves streaming responses, so chat completions should still stream b
 In PowerShell:
 
 ```powershell
-cd "C:\Users\John Doe\Documents\Codex\2026-08-16\referenced-chatgpt-conversation-this-is-an\outputs\agentrouter-proxy"
+cd "YOUR-PATH-TO\agentrouter-proxy-vscode"
 npm start
 ```
 
